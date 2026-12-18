@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090711">
+    <meta name="description" content="Sana söylemek istediğim bir şey var.">
+    <title>Sana Bir Şey Söyleyeceğim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress-track" aria-hidden="true"><div class="progress-fill"></div></div>
+
+    <main class="experience">
+        <section class="screen active" id="screen-1" data-step="1" aria-labelledby="title-1">
+            <div class="eyebrow"><span class="eyebrow-line"></span> SENİN İÇİN <span class="eyebrow-line"></span></div>
+            <h1 id="title-1">Hazır mısın<span class="accent">?</span></h1>
+            <p class="description">Sana küçük bir şey hazırladım. Devam etmeden önce gerçekten hazır olduğundan emin olmak istiyorum.</p>
+            <div class="actions">
+                <button class="button button-primary" data-next="2">Hazırım <span>❤️</span></button>
+                <button class="button button-quiet" data-next="pause">Şimdi değil</button>
+            </div>
+            <p class="step-note">01 <span>/</span> 05</p>
+        </section>
+
+        <section class="screen" id="screen-2" data-step="2" aria-labelledby="title-2" aria-hidden="true">
+            <div class="eyebrow"><span class="eyebrow-line"></span> KÜÇÜK BİR NOT <span class="eyebrow-line"></span></div>
+            <h1 id="title-2">Emin misin<span class="accent">?</span></h1>
+            <p class="description">Birazdan göreceğin şeyden sonra şu anki samimiyetimizin değişeceğini düşünüyorsan burada çıkabilirsin. Çünkü seninle olan arkadaşlığımız benim için gerçekten değerli.</p>
+            <div class="actions">
+                <button class="button button-primary" data-next="3">Evet, eminim.</button>
+                <button class="button button-quiet" data-next="pause">Vazgeçtim</button>
+            </div>
+            <p class="step-note">02 <span>/</span> 05</p>
+        </section>
+
+        <section class="screen" id="screen-3" data-step="3" aria-labelledby="title-3" aria-hidden="true">
+            <div class="eyebrow"><span class="eyebrow-line"></span> SON BİR KONTROL <span class="eyebrow-line"></span></div>
+            <h1 id="title-3">Son bir kez<br> soruyorum<span class="accent">...</span></h1>
+            <p class="description">Bundan sonra söyleyeceklerimi gerçekten öğrenmek istiyor musun?</p>
+            <div class="actions">
+                <button class="button button-primary" data-next="4">Evet, devam et <span>❤️</span></button>
+                <button class="button button-quiet" data-next="pause">Şimdilik vazgeçtim</button>
+            </div>
+            <p class="step-note">03 <span>/</span> 05</p>
+        </section>
+
+        <section class="screen confession" id="screen-4" data-step="4" aria-labelledby="title-4" aria-hidden="true">
+            <div class="eyebrow"><span class="eyebrow-line"></span> İÇİMDEN GELENLER <span class="eyebrow-line"></span></div>
+            <div class="letter-seal" aria-hidden="true">♡</div>
+            <h1 id="title-4">Sana söylemek<br>istediğim bir şey var<span class="accent">...</span></h1>
+            <div class="letter-copy">
+                <p>Masal, bunu söylerken de çok korkuyorum. Şu anki samimiyetimizin bozulmasından korkuyorum ama söylemek istedim. Cevabın hayır olsa bile benim hiç üzülmeyeceğimi bil. Yeter ki samimiyetimiz hiç bozulmasın.</p>
+                <p class="love-line">Ben senden hoşlanıyorum<span> ❤️</span></p>
+            </div>
+            <div class="actions">
+                <button class="button button-primary" data-next="5">Devam et <span>→</span></button>
+            </div>
+            <p class="step-note">04 <span>/</span> 05</p>
+        </section>
+
+        <section class="screen final-question" id="screen-5" data-step="5" aria-labelledby="title-5" aria-hidden="true">
+            <div class="eyebrow"><span class="eyebrow-line"></span> CEVABIN NE OLURSA OLSUN <span class="eyebrow-line"></span></div>
+            <div class="icon-orbit final-orbit" aria-hidden="true"><span class="orbit-dot"></span><span class="orbit-heart">♥</span></div>
+            <h1 id="title-5">Peki, bir şansımız<br>var mı<span class="accent">? ❤️</span></h1>
+            <p class="description">Ben seninle arkadaşlığımızdan daha fazlasını yaşamayı isterim. Peki sen ne düşünüyorsun?</p>
+            <div class="actions answer-actions">
+                <button class="button button-primary" data-answer="yes">Ben de bir şans vermek isterim <span>❤️</span></button>
+                <button class="button button-secondary" data-answer="friends">En sevdiğim arkadaşım olarak görüyorum.</button>
+            </div>
+            <p class="step-note">05 <span>/</span> 05</p>
+        </section>
+
+        <section class="screen response-screen" id="screen-response" aria-live="polite" aria-hidden="true">
+            <div class="response-symbol" aria-hidden="true">♡</div>
+            <p class="eyebrow response-eyebrow">SANA VE CEVABINA</p>
+            <h1 id="response-title"></h1>
+            <p class="description" id="response-copy"></p>
+            <button class="button button-quiet restart-button" id="restart-button">Hikâyeyi baştan al <span>↺</span></button>
+        </section>
+
+    </main>
+
+    <div class="floating-layer" aria-hidden="true"></div>
+    <div class="pause-toast" role="status" aria-live="polite">Sorun değil, ne zaman istersen buradayım. <span>♡</span></div>
+</body>
+</html>
